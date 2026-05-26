@@ -1,0 +1,39 @@
+1. Explique com suas palavras o que e um ponteiro em programacao.
+
+2. Em linguagens como C, o que significa dizer que uma variavel armazena o endereco de memoria de outra variavel?
+
+3. Python possui ponteiros como C? Explique como Python trabalha com referencias a objetos.
+
+4. Crie uma variavel chamada numero com o valor 10 e uma segunda variavel chamada referencia que receba numero. Exiba as duas variaveis.
+
+5. Altere o valor da variavel numero depois de criar referencia. O valor de referencia tambem muda? Explique o resultado em Python.
+
+6. Crie uma lista chamada valores com tres numeros. Crie outra variavel chamada ponteiro_lista que receba valores. Altere um elemento usando ponteiro_lista e exiba valores.
+
+7. Explique por que, no caso de listas, duas variaveis podem apontar para o mesmo objeto em Python.
+
+8. Use a funcao id() para mostrar o identificador de memoria de duas variaveis que apontam para o mesmo objeto.
+
+9. Crie duas listas iguais usando valores diferentes, por exemplo lista1 = [1, 2, 3] e lista2 = [1, 2, 3]. Use id() para verificar se elas sao o mesmo objeto.
+
+10. Explique a diferenca entre usar == e is em Python.
+
+11. Crie um programa que compare duas variaveis usando == e is, mostrando a diferenca entre comparar valores e comparar referencias.
+
+12. Crie uma funcao chamada alterar_lista(lista) que receba uma lista e adicione um novo elemento nela. Depois, mostre que a lista original foi modificada.
+
+13. Crie uma funcao chamada alterar_numero(numero) que tente modificar um numero inteiro recebido por parametro. Depois, mostre se a variavel original foi alterada.
+
+14. Explique por que objetos mutaveis, como listas e dicionarios, podem ser alterados dentro de funcoes em Python.
+
+15. Explique por que objetos imutaveis, como inteiros, floats, strings e tuplas, nao sao alterados diretamente dentro de funcoes.
+
+16. Crie um dicionario chamado aluno com nome e idade. Crie uma segunda variavel chamada referencia_aluno apontando para o mesmo dicionario. Altere a idade usando referencia_aluno e exiba aluno.
+
+17. Use o metodo copy() para criar uma copia de uma lista. Altere a copia e mostre que a lista original nao foi modificada.
+
+18. Crie uma lista dentro de outra lista e faca uma copia com copy(). Altere a lista interna e observe o que acontece com a lista original.
+
+19. Pesquise e explique a diferenca entre copia rasa e copia profunda em Python. Crie um exemplo usando copy.copy() e copy.deepcopy().
+
+20. Crie um programa em Python que simule ponteiros usando referencias: duas variaveis devem apontar para a mesma lista, uma deve modificar a lista e a outra deve mostrar a alteracao.
